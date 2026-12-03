@@ -2,6 +2,10 @@
 
 A lightweight, native Linux desktop GUI utility in Rust dedicated exclusively to controlling the sample rate and bit depth of the **Senary/Conexant SN6140** HDA audio codec on PipeWire + WirePlumber 0.5+.
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="SN6140 Audio Controller" width="460" />
+</p>
+
 ## Features
 
 - **Strict SN6140 Hardware Scope**: Automatically scans `/proc/asound/card*/codec#*` for `SN6140` and resolves its matching PipeWire analog stereo sink (`pw-dump` with `pactl` fallback). Displays a clear error banner and disables controls if the SN6140 codec is not present.
